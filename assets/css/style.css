@@ -1697,40 +1697,12 @@ color: #555;
 
 
 /* ========== ABOUT PAGE ========== */
-
 /* ===== ABOUT HERO ===== */
 
 .about-hero {
 background: var(--faded-scotland-purple);
 padding: 90px 0 75px;
 text-align: center;
-}
-
-.about-eyebrow {
-margin-bottom: 12px;
-font-size: 0.8rem;
-font-weight: 600;
-letter-spacing: 2px;
-text-transform: uppercase;
-color: var(--purple);
-}
-
-.about-eyebrow-orange {
-margin-bottom: 12px;
-font-size: 0.8rem;
-font-weight: 600;
-letter-spacing: 2px;
-text-transform: uppercase;
-color: var(--orange);
-}
-
-.about-eyebrow-magenta {
-margin-bottom: 12px;
-font-size: 0.8rem;
-font-weight: 600;
-letter-spacing: 2px;
-text-transform: uppercase;
-color: var(--magenta);
 }
 
 .about-hero h1 {
@@ -1749,6 +1721,25 @@ margin: 0 auto;
 font-size: 1.15rem;
 line-height: 1.7;
 color: #555;
+}
+
+/* ===== ABOUT EYEBROWS ===== */
+
+.about-eyebrow,
+.about-eyebrow-orange {
+    margin-bottom: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.about-eyebrow {
+    color: var(--purple);
+}
+
+.about-eyebrow-orange {
+    color: var(--orange);
 }
 
 /* ===== FILM ===== */
