@@ -958,99 +958,19 @@
 
   </footer>
 
-  <script>
-    document.getElementById("copyright-year").textContent =
-      new Date().getFullYear();
+  <!-- BACK TO TOP BUTTON -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
 
+      <span class="back-to-top-circle">
+          <i class="fa fa-angle-up" aria-hidden="true"></i>
+      </span>
 
-    document.addEventListener("DOMContentLoaded", function () {
-    const currentPage = window.location.pathname.split("/").pop() || "index.html";
+      <span class="back-to-top-text">Back to Top</span>
 
-    document.querySelectorAll(".navbar-nav .nav-link").forEach(function (link) {
-        const linkPage = link.getAttribute("href").split("/").pop();
+  </button>
 
-        if (linkPage === currentPage) {
-            link.classList.add("active");
-            link.setAttribute("aria-current", "page");
-        }
-    });
-});
-
-    document.addEventListener("DOMContentLoaded", function () {
-        const currentPage = window.location.pathname.split("/").pop() || "index.html";
-
-        document.querySelectorAll(".footer-links a").forEach(function (link) {
-            const linkPage = link.getAttribute("href").split("/").pop();
-
-            if (linkPage === currentPage) {
-                link.classList.add("active");
-                link.setAttribute("aria-current", "page");
-            }
-        });
-    });
-
-  </script>
-
-  <script>
-        $(document).ready(function () {
-
-            var $grid = $('.gallery-grid');
-
-            $grid.imagesLoaded(function () {
-                $grid.masonry({
-                    itemSelector: '.gallery-item',
-                    percentPosition: true
-                });
-            });
-
-            $('.gallery-link').click(function (e) {
-                e.preventDefault();
-
-                var img = $(this).data('img');
-                var video = $(this).data('video');
-                var caption = $(this).data('caption');
-
-                // Reset both media elements
-                $('#modalImage').hide().attr('src', '');
-                $('#modalVideo').hide().attr('src', '').get(0).pause();
-
-                if (video) {
-
-                    // Display and autoplay video
-                    $('#modalVideo')
-                        .attr('src', video)
-                        .show();
-
-                } else {
-
-                    // Display image
-                    $('#modalImage')
-                        .attr('src', img)
-                        .show();
-
-                }
-
-                $('#modalCaption').text(caption);
-
-                $('#galleryModal').modal('show');
-                if (video) {
-                    $('#galleryModal').one('shown.bs.modal', function () {
-                        $('#modalVideo').get(0).play();
-                    });
-                }
-            });
-
-            // Stop video when modal closes
-            $('#galleryModal').on('hidden.bs.modal', function () {
-                var video = $('#modalVideo').get(0);
-
-                video.pause();
-                video.removeAttribute('src');
-                video.load();
-            });
-
-        });
-    </script>
+  <!-- Custom JavaScript -->
+  <script src="assets/js/main.js"></script>
 
 </body>
 

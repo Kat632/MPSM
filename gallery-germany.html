@@ -419,66 +419,20 @@
 
   </footer>
 
-    <!-- JavaScript -->
-  <script>
-    document.getElementById("copyright-year").textContent =
-      new Date().getFullYear();
+  <!-- BACK TO TOP BUTTON -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
 
-    document.addEventListener("DOMContentLoaded", function () {
-    const currentPage = window.location.pathname.split("/").pop() || "index.html";
+      <span class="back-to-top-circle">
+          <i class="fa fa-angle-up" aria-hidden="true"></i>
+      </span>
 
-    document.querySelectorAll(".navbar-nav .nav-link").forEach(function (link) {
-        const linkPage = link.getAttribute("href").split("/").pop();
+      <span class="back-to-top-text">Back to Top</span>
 
-        if (linkPage === currentPage) {
-            link.classList.add("active");
-            link.setAttribute("aria-current", "page");
-        }
-    });
-});
+  </button>
 
-    document.addEventListener("DOMContentLoaded", function () {
-        const currentPage = window.location.pathname.split("/").pop() || "index.html";
-
-        document.querySelectorAll(".footer-links a").forEach(function (link) {
-            const linkPage = link.getAttribute("href").split("/").pop();
-
-            if (linkPage === currentPage) {
-                link.classList.add("active");
-                link.setAttribute("aria-current", "page");
-            }
-        });
-    });
-
-  </script>
-
-    <script>
-        $(document).ready(function () {
-
-            var $grid = $('.gallery-grid');
-
-            $grid.imagesLoaded(function () {
-                $grid.masonry({
-                    itemSelector: '.gallery-item',
-                    percentPosition: true
-                });
-            });
-
-            $('.gallery-link').click(function (e) {
-                e.preventDefault();
-
-                var img = $(this).data('img');
-                var caption = $(this).data('caption');
-
-                $('#modalImage').attr('src', img);
-                $('#modalCaption').text(caption);
-
-                $('#galleryModal').modal('show');
-            });
-
-        });
-    </script>
-
+  <!-- Custom JavaScript -->
+  <script src="assets/js/main.js"></script>
+  
 </body>
 
 </html>
